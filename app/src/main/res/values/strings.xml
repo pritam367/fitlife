@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FitLife</string>
+
+    <!-- Home Activity -->
+    <string name="welcome_to_fitlife">Welcome to FitLife</string>
+    <string name="fitness_companion">Your Personal Fitness Companion</string>
+    <string name="login">LOGIN</string>
+    <string name="sign_up">SIGN UP</string>
+    <string name="continue_as_guest">Continue as Guest</string>
+
+    <!-- Login Activity -->
+    <string name="welcome_back">Welcome Back!</string>
+    <string name="login_to_continue">Login to continue your fitness journey</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="dont_have_account">Don\'t have an account? </string>
+    <string name="sign_up_here">Sign Up here</string>
+
+    <!-- Signup Activity -->
+    <string name="create_account">Create Account</string>
+    <string name="signup_to_start">Sign up to start your fitness journey</string>
+    <string name="email">Email</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="already_have_account">Already have an account? </string>
+    <string name="login_here">Login here</string>
+
+    <!-- Workout List Activity -->
+    <string name="my_workouts">My Workouts</string>
+    <string name="no_workouts_found">No workouts found.\nTap + to add your first workout!</string>
+
+    <!-- Create Workout Activity -->
+    <string name="create_workout">Create Workout</string>
+    <string name="workout_title">Workout Title</string>
+    <string name="sets">Sets</string>
+    <string name="reps">Reps</string>
+    <string name="equipment">Equipment (comma separated)</string>
+    <string name="instructions">Instructions</string>
+    <string name="save_workout">SAVE WORKOUT</string>
+    <string name="update_workout">UPDATE WORKOUT</string>
+
+    <!-- Workout Item -->
+    <string name="options">Options</string>
+    <string name="workout_image">Workout image</string>
+
+    <!-- Messages -->
+    <string name="workout_saved">Workout saved successfully!</string>
+    <string name="workout_updated">Workout updated successfully!</string>
+    <string name="workout_deleted">Workout deleted!</string>
+    <string name="login_successful">Login successful!</string>
+    <string name="signup_successful">Account created successfully!</string>
+    <string name="error_empty_fields">Please fill all required fields</string>
+    <string name="error_invalid_credentials">Invalid username or password</string>
+    <string name="error_username_exists">Username already exists</string>
+    <string name="error_email_exists">Email already registered</string>
+
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="mark_completed">Mark Completed</string>
+    <string name="send_sms">Send via SMS</string>
+    <string name="completed">Completed</string>
+    <string name="mark_as_completed">Mark as Completed</string>
+    <string name="unmark_completed">Unmark Completed</string>
+
+    <string name="add_new_workout">Add new workout</string>
+    <string name="ic_fitness">Fitness icon</string>
+    <string name="share">Share</string>
+    <string name="send_via_sms">Send via SMS</string>
+    <string name="view_on_map">View on Map</string>
+    <string name="location_icon">Location Icon</string>
+    <string name="geotag_instructions">📍 How to use geotagging:
+
+1. Click \'Get Current Location\' to tag your current location
+2. The map will show your workout location
+3. Use \'Share Location\' to send it via SMS or other apps
+
+This feature helps you remember where you did specific workouts!</string>
+
+    <string name="stat_total">Total</string>
+    <string name="stat_done">Completed</string>
+    <string name="stat_left">Pending</string>
+    <string name="workout_format">%1$d Sets • %2$d Reps</string>
+</resources>
